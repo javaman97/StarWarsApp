@@ -5,6 +5,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import com.aman.starwarsapp.data.local.entity.Character
 
 @Dao
 interface CharacterDao {
@@ -23,7 +24,7 @@ interface CharacterDao {
     fun getCharacters(searchQuery: String?): PagingSource<Int,Character>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun insertCharcters(characters: List<Character>): List<Long>
+    suspend fun insertCharacters(characters: List<Character>): List<Long>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertCharacter(character:Character): Long

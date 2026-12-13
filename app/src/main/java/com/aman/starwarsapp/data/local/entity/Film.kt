@@ -1,11 +1,12 @@
 package com.aman.starwarsapp.data.local.entity
 
 import androidx.room.ColumnInfo
+import androidx.room.Entity
 import androidx.room.PrimaryKey
-import com.aman.starwarsapp.data.local.entity.Character.TableInfo
 import com.aman.starwarsapp.data.network.model.FilmResponse
 import com.aman.starwarsapp.domain.StarWarsMovie
 
+@Entity
 data class Film(
     @PrimaryKey(autoGenerate = false)
     @ColumnInfo(TableInfo.ID_COLUMN_NAME)

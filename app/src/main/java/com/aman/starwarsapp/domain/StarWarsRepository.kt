@@ -1,5 +1,6 @@
 package com.aman.starwarsapp.domain
 
+import androidx.paging.PagingData
 import kotlinx.coroutines.flow.Flow
 
 interface StarWarsRepository {
