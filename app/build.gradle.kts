@@ -42,9 +42,20 @@ dependencies {
     implementation(libs.retrofit)
     implementation(libs.converter.gson)
 
+    // paging
+    implementation(libs.androidx.paging.runtime)
+
     // Dagger Hilt
     implementation(libs.hilt.android)
+    implementation(libs.androidx.room3.common.jvm)
     kapt(libs.hilt.compiler)
+
+    // Room
+    implementation(libs.androidx.room.ktx)
+    implementation("androidx.room:room-runtime:")
+    annotationProcessor(libs.androidx.room.compiler)
+    kapt("androidx.room:room-compiler:2.8.5")
+    implementation(libs.androidx.room.paging)
 
     // Navigation
     implementation(libs.androidx.navigation.fragment.ktx)
