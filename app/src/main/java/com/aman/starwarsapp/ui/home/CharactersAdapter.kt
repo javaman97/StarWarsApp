@@ -6,7 +6,7 @@ import androidx.paging.PagingDataAdapter
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import com.aman.starwarsapp.databinding.RvItemCharacterBinding
-import com.aman.starwarsapp.domain.StarWarCharacter
+import com.aman.starwarsapp.domain.entity.StarWarCharacter
 
 class CharactersAdapter(
     private val onClickListener: (StarWarCharacter) -> Unit,

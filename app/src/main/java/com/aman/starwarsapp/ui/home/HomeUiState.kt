@@ -1,7 +1,7 @@
 package com.aman.starwarsapp.ui.home
 
 import androidx.paging.PagingData
-import com.aman.starwarsapp.domain.StarWarCharacter
+import com.aman.starwarsapp.domain.entity.StarWarCharacter
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 

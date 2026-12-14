@@ -4,7 +4,7 @@ import android.content.Context
 import com.aman.starwarsapp.data.local.StarWarsDataStore
 import com.aman.starwarsapp.data.network.StarWarsDataSource
 import com.aman.starwarsapp.data.repository.StarWarsRepositoryImpl
-import com.aman.starwarsapp.domain.StarWarsRepository
+import com.aman.starwarsapp.domain.repository.StarWarsRepository
 import dagger.Binds
 import dagger.Module
 import dagger.Provides

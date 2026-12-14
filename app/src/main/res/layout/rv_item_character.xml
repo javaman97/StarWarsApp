@@ -3,7 +3,7 @@
     <data>
         <variable
             name="character"
-            type="com.aman.starwarsapp.domain.StarWarCharacter" />
+            type="com.aman.starwarsapp.domain.entity.StarWarCharacter" />
     </data>
 
     <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"

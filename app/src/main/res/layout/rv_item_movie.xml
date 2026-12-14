@@ -6,7 +6,7 @@
     <data>
         <variable
             name="film"
-            type="com.aman.starwarsapp.domain.StarWarsMovie" />
+            type="com.aman.starwarsapp.domain.entity.StarWarsMovie" />
     </data>
 
     <com.google.android.material.card.MaterialCardView

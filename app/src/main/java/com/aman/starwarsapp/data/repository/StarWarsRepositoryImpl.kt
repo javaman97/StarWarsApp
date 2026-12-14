@@ -9,9 +9,9 @@ import com.aman.starwarsapp.data.network.StarWarsDataSource
 import com.aman.starwarsapp.data.local.StarWarsDataStore
 import com.aman.starwarsapp.data.local.entity.toDomain
 import com.aman.starwarsapp.data.repository.paging.CharacterRemoteMediator
-import com.aman.starwarsapp.domain.StarWarCharacter
-import com.aman.starwarsapp.domain.StarWarsMovie
-import com.aman.starwarsapp.domain.StarWarsRepository
+import com.aman.starwarsapp.domain.entity.StarWarCharacter
+import com.aman.starwarsapp.domain.entity.StarWarsMovie
+import com.aman.starwarsapp.domain.repository.StarWarsRepository
 import com.aman.starwarsapp.data.repository.paging.FilmRemoteMediator
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map

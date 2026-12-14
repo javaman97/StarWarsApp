@@ -4,7 +4,7 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import com.aman.starwarsapp.data.network.model.CharacterResponse
-import com.aman.starwarsapp.domain.StarWarCharacter
+import com.aman.starwarsapp.domain.entity.StarWarCharacter
 
 @Entity(tableName = "character")
 data class Character(

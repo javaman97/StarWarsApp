@@ -17,7 +17,7 @@ import com.aman.starwarsapp.ui.home.CharactersAdapter
 import com.aman.starwarsapp.ui.home.HomeViewModel
 import com.aman.starwarsapp.R
 import com.aman.starwarsapp.databinding.FragmentHomeBinding
-import com.aman.starwarsapp.domain.StarWarCharacter
+import com.aman.starwarsapp.domain.entity.StarWarCharacter
 import com.aman.starwarsapp.ui.home.dialog.CharacterFilterBottomSheet
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.Flow

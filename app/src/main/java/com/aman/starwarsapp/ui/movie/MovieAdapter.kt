@@ -6,7 +6,7 @@ import androidx.paging.PagingDataAdapter
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import com.aman.starwarsapp.databinding.RvItemMovieBinding
-import com.aman.starwarsapp.domain.StarWarsMovie
+import com.aman.starwarsapp.domain.entity.StarWarsMovie
 
 class MovieAdapter :
     PagingDataAdapter<StarWarsMovie, MovieAdapter.MovieItemViewHolder>(CHARACTER_COMPARATOR) {

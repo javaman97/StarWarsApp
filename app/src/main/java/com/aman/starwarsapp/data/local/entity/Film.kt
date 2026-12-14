@@ -4,7 +4,7 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import com.aman.starwarsapp.data.network.model.FilmResponse
-import com.aman.starwarsapp.domain.StarWarsMovie
+import com.aman.starwarsapp.domain.entity.StarWarsMovie
 
 @Entity
 data class Film(

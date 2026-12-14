@@ -1,4 +1,4 @@
-package com.aman.starwarsapp.domain
+package com.aman.starwarsapp.domain.entity
 
 data class StarWarCharacter(
     val id:Int,
