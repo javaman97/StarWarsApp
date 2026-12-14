@@ -7,7 +7,26 @@
 
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.aman.starwarsapp.HomeFragment"
+        android:name="com.aman.starwarsapp.ui.home.HomeFragment"
         android:label="Home"
-        tools:layout="@layout/fragment_home" />
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_movieFragment"
+            app:destination="@id/movieFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/movieFragment"
+        android:name="com.aman.starwarsapp.ui.movie.MovieFragment"
+        android:label="fragment_movie"
+        tools:layout="@layout/fragment_movie" >
+
+        <argument
+            android:name="character_id"
+            app:argType="integer"/>
+
+        <argument
+            android:name="character_name"
+            app:argType="string"/>
+
+    </fragment>
 </navigation>

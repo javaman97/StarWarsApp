@@ -1,6 +1,8 @@
 package com.aman.starwarsapp.di
 
 import android.content.Context
+import com.aman.starwarsapp.data.local.StarWarsDataStore
+import com.aman.starwarsapp.data.network.StarWarsDataSource
 import com.aman.starwarsapp.data.repository.StarWarsRepositoryImpl
 import com.aman.starwarsapp.domain.StarWarsRepository
 import dagger.Binds
@@ -60,12 +62,12 @@ companion object {
 
     @Singleton
     @Provides
-    fun providesStarWarsDataSource(retrofit: Retrofit):StarWarsDataSource =
+    fun providesStarWarsDataSource(retrofit: Retrofit): StarWarsDataSource =
         retrofit.create(StarWarsDataSource::class.java)
 
     @Singleton
     @Provides
-    fun providesStarWarsDataSource(@ApplicationContext context: Context):StarWarsDataStore =
+    fun providesStarWarsDataStore(@ApplicationContext context: Context): StarWarsDataStore =
         StarWarsDataStore.createDatabase(context)
 
 

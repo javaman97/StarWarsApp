@@ -1,5 +1,4 @@
-package com.aman.starwarsapp
-
+package com.aman.starwarsapp.ui.home
 
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -14,13 +13,17 @@ import androidx.navigation.fragment.findNavController
 import androidx.paging.LoadState
 import androidx.paging.PagingData
 import androidx.recyclerview.widget.GridLayoutManager
+import com.aman.starwarsapp.ui.home.CharactersAdapter
+import com.aman.starwarsapp.ui.home.HomeViewModel
+import com.aman.starwarsapp.R
 import com.aman.starwarsapp.databinding.FragmentHomeBinding
+import com.aman.starwarsapp.domain.StarWarCharacter
+import com.aman.starwarsapp.ui.home.dialog.CharacterFilterBottomSheet
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChangedBy
 import kotlinx.coroutines.launch
-import kotlin.getValue
 
 @AndroidEntryPoint
 class HomeFragment : Fragment() {
@@ -74,14 +77,14 @@ class HomeFragment : Fragment() {
         viewLifecycleOwner.lifecycleScope.launch {
             viewModel.state
                 .flowWithLifecycle(viewLifecycleOwner.lifecycle)
-                .distinctUntilChangedBy { it.characters }
+                .distinctUntilChangedBy { it.character }
                 .collectLatest {
-                    observePagingData(it.characters)
+                    observePagingData(it.character)
                 }
         }
     }
 
-    private fun observePagingData(flow: Flow<PagingData<StarWarsCharacter>>) {
+    private fun observePagingData(flow: Flow<PagingData<StarWarCharacter>>) {
         viewLifecycleOwner.lifecycleScope.launch {
             flow
                 .flowWithLifecycle(viewLifecycleOwner.lifecycle)

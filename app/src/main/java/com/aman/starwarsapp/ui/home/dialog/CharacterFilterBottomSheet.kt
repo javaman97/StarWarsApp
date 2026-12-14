@@ -1,23 +1,25 @@
-package com.example.starnetvoyager.ui.home.dialog
+package com.aman.starwarsapp.ui.home.dialog
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.AdapterView
-import android.widget.AdapterView.OnItemSelectedListener
 import android.widget.ArrayAdapter
 import androidx.fragment.app.viewModels
 import androidx.lifecycle.flowWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import com.aman.starwarsapp.R
+import com.aman.starwarsapp.databinding.FragmentHomeCharacterFilterBinding
+import com.aman.starwarsapp.ui.home.CharacterFilters
+import com.aman.starwarsapp.ui.home.HomeViewModel
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
-import kotlin.getValue
 
 class CharacterFilterBottomSheet : BottomSheetDialogFragment() {
 
-    private var binding: CharacterFilterBottomSheet? = null
+    private var binding: FragmentHomeCharacterFilterBinding? = null
     private val viewModel: HomeViewModel by viewModels({ requireParentFragment() })
     private var userSelectedGender: CharacterFilters.Gender? = null
 
@@ -48,7 +50,7 @@ class CharacterFilterBottomSheet : BottomSheetDialogFragment() {
             items
         )
         selectGender.onItemSelectedListener =
-            object : OnItemSelectedListener {
+            object : AdapterView.OnItemSelectedListener {
                 override fun onItemSelected(
                     parent: AdapterView<*>?,
                     view: View?,
