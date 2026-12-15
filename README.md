@@ -2,6 +2,13 @@
 
 A modern Android application that provides comprehensive information about the Star Wars universe, utilizing the [SWAPI](https://swapi.dev/) (Star Wars API). This project demonstrates the implementation of Clean Architecture, MVVM, and the latest Android Jetpack libraries.
 
+<img width="360" height="780" alt="image" src="https://github.com/user-attachments/assets/7f3b700e-e12e-4323-809f-2ce73efe195b"/>
+<img width="360" height="780" alt="image" src="https://github.com/user-attachments/assets/1e5be2c7-ea12-4a46-be54-7b021638ffcd" />
+<img width="360" height="780" alt="image" src="https://github.com/user-attachments/assets/37eebe2f-469f-4349-b0ab-6a0753c27f9b" />
+
+
+
+
 ## 🚀 Features
 
 - **Character Explorer**: Browse a list of Star Wars characters with efficient pagination powered by Paging 3.
@@ -62,4 +69,3 @@ The project follows **Clean Architecture** principles and the **MVVM (Model-View
 3. Build the project and run it on an emulator or physical device.
 
 ---
-*May the Force be with your code.*
