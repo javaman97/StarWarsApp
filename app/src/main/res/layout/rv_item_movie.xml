@@ -35,6 +35,32 @@
                 tools:text="Luke Skywalker" />
 
             <TextView
+                android:id="@+id/tv_director"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:ellipsize="end"
+                android:maxLines="8"
+                android:text="@{film.director}"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tv_film_title"
+                app:layout_constraintTop_toBottomOf="@+id/tv_film_title" />
+
+            <TextView
+                android:id="@+id/tv_producer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:ellipsize="end"
+                android:maxLines="8"
+                android:text="@{film.producer}"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tv_director"
+                app:layout_constraintTop_toBottomOf="@+id/tv_director" />
+
+            <TextView
                 android:id="@+id/tv_opening_craw"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -44,8 +70,8 @@
                 android:text="@{film.openingCrawl}"
                 android:textAppearance="?attr/textAppearanceBodyMedium"
                 app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="@+id/tv_film_title"
-                app:layout_constraintTop_toBottomOf="@+id/tv_film_title" />
+                app:layout_constraintStart_toStartOf="@+id/tv_producer"
+                app:layout_constraintTop_toBottomOf="@+id/tv_producer" />
 
 
         </androidx.constraintlayout.widget.ConstraintLayout>
